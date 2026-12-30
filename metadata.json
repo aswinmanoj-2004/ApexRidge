@@ -1,0 +1,6 @@
+{
+  "name": "Apex Ridge",
+  "description": "A 3D arcade mountain racing game built with Three.js featuring sports cars, supercars, drifting, nitro boosts, AI opponents, and career progression.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
